@@ -47,7 +47,10 @@ export const resume = {
       location: "Remote",
       url: "https://ravenna.ai",
       highlights: [
-        "Working hands-on with customers at Ravenna (the agentic service desk for IT, HR, and Operations that lives in Slack).",
+        "Work hands-on with 25+ customers through POCs and onboarding, connecting Okta, Slack, Google Workspace, Jira, Entra, Iru, and other MDM tools, and setting up agents and workflows around how each IT team already works.",
+        "Build custom Foundry integrations and agent actions for tools Ravenna doesn't support natively, such as Microsoft Graph and also extending our own built-in integrations like Okta.",
+        "Turn customer calls into countless feature requests and bug reports, and root-cause production issues down to the code, contributing fixes to the Ravenna web app.",
+        "Own Ravenna's MCP marketplace listings across Anthropic, OpenAI, and SpaceXSI.",
       ],
     },
     {
