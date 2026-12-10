@@ -36,7 +36,7 @@ export const resume = {
     url: "https://brodyberson.com",
     location: "East Grand Rapids, Michigan",
     summary:
-      "Forward Deployed Engineer working across APIs, AI agents, rapid prototyping, hands-on customer engineering, and partnerships. Currently at Ravenna, the agentic service desk for IT, HR, and Ops. Previously embedded on Zapier's MCP team from its infancy, driving adoption with AI partners like OpenAI, Anthropic, Google, Microsoft, Meta, and xAI.",
+      "Forward Deployed Engineer working across APIs, MCP, AI agents, enterprise identity and IT systems like Okta and Entra, rapid prototyping, hands-on customer engineering, and partnerships. Currently at Ravenna, the agentic service desk for IT, HR, and Ops. Previously embedded on Zapier's MCP team from its infancy, driving adoption with AI partners like OpenAI, Anthropic, Google, Microsoft, Meta, and xAI.",
   },
   work: [
     {
@@ -47,10 +47,11 @@ export const resume = {
       location: "Remote",
       url: "https://ravenna.ai",
       highlights: [
-        "Work hands-on with 25+ customers through POCs and onboarding, connecting Okta, Slack, Google Workspace, Jira, Entra, Iru, and other MDM tools, and setting up agents and workflows around how each IT team already works.",
-        "Build custom Foundry integrations and agent actions for tools Ravenna doesn't support natively, such as Microsoft Graph and also extending our own built-in integrations like Okta.",
-        "Turn customer calls into countless feature requests and bug reports, and root-cause production issues down to the code, contributing fixes to the Ravenna web app.",
-        "Own Ravenna's MCP marketplace listings across Anthropic, OpenAI, and SpaceXSI.",
+        "Led 25+ enterprise IT POCs and deployments, integrating Okta, Microsoft Entra, Google Workspace, Jira, Slack, and MDM tools (including Iru) to automate access requests, provisioning, and IT service workflows using AI agents.",
+        "Architected custom Foundry integrations and agent actions for Microsoft Graph and extended native Okta capabilities, handling OAuth/API scoping and secure execution for privileged IT operations.",
+        "Partnered directly with Product and Engineering to shape the roadmap from customer insights, validating early-stage capabilities with design partners while debugging production issues and shipping code fixes to the Ravenna platform.",
+        "Owned end-to-end technical validation and launch of Ravenna's MCP server across partner marketplaces (Anthropic, OpenAI, and SpaceXSI), bridging engineering implementation with partner GTM.",
+        "Built repeatable POC demos, reference deployments, and customer enablement assets to help GTM teams qualify and scale agentic IT workflows across new accounts.",
       ],
     },
     {
@@ -257,8 +258,12 @@ export const resume = {
   ] satisfies ProjectEntry[],
   skills: [
     "Model Context Protocol (MCP)",
+    "AI agents",
     "Solutions engineering",
     "APIs & integrations",
+    "OAuth / OIDC",
+    "Okta",
+    "Enterprise IT",
     "Partner engineering",
     "TypeScript / Node.js",
     "Technical solution design",
